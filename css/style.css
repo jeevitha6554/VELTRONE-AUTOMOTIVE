@@ -1,0 +1,556 @@
+
+:root {
+    --black: #050505;
+    --dark: #101010;
+    --gold: #c6a15b;
+    --gold-light: #ecd39a;
+    --white: #f5f2eb;
+    --gray: #999;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    background: rgba(0,0,0,.85);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid #ffffff15;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    white-space: nowrap;
+}
+
+.logo span {
+    font-size: 18px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a,
+.nav-btn {
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.navbar nav a:hover,
+.nav-btn:hover {
+    color: var(--gold);
+}
+
+.nav-btn {
+    border: 1px solid var(--gold);
+    padding: 13px 18px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 70% 55%, #292115 0%, #11100e 30%, #030303 75%);
+}
+
+.hero-glow {
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    right: 8%;
+    top: 20%;
+    background: #c69b3a15;
+    filter: blur(100px);
+    border-radius: 50%;
+}
+
+#carCanvas {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+    margin-left: 10%;
+    max-width: 650px;
+    pointer-events: none;
+}
+
+.hero-content a {
+    pointer-events: auto;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 8vw, 110px);
+    line-height: .85;
+    font-weight: 500;
+    letter-spacing: -3px;
+}
+
+.hero h1 span,
+.about h2 span,
+.showcase h2 span {
+    color: var(--gold);
+}
+
+.hero-text {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 2;
+    letter-spacing: 1.5px;
+    max-width: 470px;
+    margin: 35px 0;
+}
+
+.gold-btn {
+    display: inline-block;
+    padding: 17px 30px;
+    border: none;
+    background: linear-gradient(120deg, #b18b49, #efd49b);
+    color: #090909;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.gold-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #c6a15b45;
+}
+
+.hero-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 8%;
+    right: 8%;
+    display: flex;
+    justify-content: space-between;
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 3px;
+    z-index: 5;
+}
+
+/* COMMON */
+
+.section {
+    padding: 120px 9%;
+}
+
+.section-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 6vw, 75px);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.section-intro {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 2;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 70px;
+    align-items: center;
+    background: #090909;
+}
+
+.about h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 5vw, 70px);
+    line-height: 1;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.about-text > p:not(.eyebrow) {
+    color: #999;
+    font-size: 12px;
+    line-height: 2.2;
+    margin-bottom: 18px;
+}
+
+.about-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: 1s;
+}
+
+.about-image:hover img {
+    transform: scale(1.05);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: white;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+/* COLLECTION */
+
+.collection {
+    background: #050505;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.car-card {
+    border: 1px solid #c6a15b25;
+    background: linear-gradient(145deg, #171717, #080808);
+    transition: .5s;
+    overflow: hidden;
+}
+
+.car-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 50px #c6a15b15;
+}
+
+.car-image {
+    position: relative;
+    overflow: hidden;
+    height: 260px;
+}
+
+.car-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .8s;
+}
+
+.car-card:hover .car-image img {
+    transform: scale(1.08);
+}
+
+.car-number {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background: #000b;
+    padding: 8px 12px;
+    font-size: 10px;
+    color: var(--gold);
+}
+
+.car-info {
+    padding: 28px;
+}
+
+.car-info p {
+    color: #888;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.car-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    color: var(--gold);
+    margin: 12px 0;
+}
+
+.car-info span {
+    font-size: 10px;
+    color: #aaa;
+    letter-spacing: 2px;
+}
+
+.car-info a {
+    display: block;
+    color: var(--gold);
+    font-size: 10px;
+    margin-top: 25px;
+    letter-spacing: 2px;
+}
+
+/* EXPERIENCE */
+
+.experience {
+    text-align: center;
+    background: radial-gradient(circle at center, #211a10, #050505 70%);
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.experience-card {
+    padding: 45px 30px;
+    border: 1px solid #c6a15b35;
+    transition: .5s;
+}
+
+.experience-card:hover {
+    transform: translateY(-10px);
+    background: #c6a15b0c;
+    border-color: var(--gold);
+}
+
+.experience-card span {
+    color: var(--gold);
+    font-size: 13px;
+}
+
+.experience-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.experience-card p {
+    color: #999;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* SHOWCASE */
+
+.showcase {
+    min-height: 550px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, #050505, #050505bb),
+    url("imgs/car3.png") center/cover no-repeat;
+}
+
+.showcase h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(50px, 7vw, 85px);
+    line-height: 1;
+    font-weight: 500;
+}
+
+.showcase p:not(.eyebrow) {
+    color: #aaa;
+    margin: 25px 0;
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background: #090909;
+}
+
+.contact form {
+    width: min(550px, 100%);
+    margin: 50px auto 0;
+    display: grid;
+    gap: 18px;
+}
+
+.contact input,
+.contact select,
+.contact textarea {
+    width: 100%;
+    background: #111;
+    color: white;
+    border: 1px solid #ffffff20;
+    padding: 18px;
+    font-family: inherit;
+    font-size: 11px;
+    outline: none;
+}
+
+.contact input:focus,
+.contact select:focus,
+.contact textarea:focus {
+    border-color: var(--gold);
+}
+
+.contact select option {
+    background: #111;
+}
+
+.contact form button {
+    justify-self: center;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #020202;
+    border-top: 1px solid #c6a15b30;
+}
+
+footer p,
+footer > a:last-child {
+    font-size: 9px;
+    color: #888;
+    letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 8px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .car-grid,
+    .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .navbar {
+        height: 70px;
+    }
+
+    .logo {
+        font-size: 19px;
+        letter-spacing: 2px;
+    }
+
+    .logo span {
+        font-size: 13px;
+    }
+
+    .navbar nav {
+        gap: 8px;
+    }
+
+    .navbar nav a {
+        font-size: 7px;
+        letter-spacing: 0;
+    }
+
+    .hero-content {
+        margin-left: 6%;
+        margin-right: 6%;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-footer {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .car-grid,
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 85px 6%;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}

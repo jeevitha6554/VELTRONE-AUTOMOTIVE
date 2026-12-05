@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AURELION MOTORS | Beyond Ordinary</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- THREE.JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- GLTF LOADER -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- =====================================
+     NAVIGATION
+===================================== -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        AURELION <span>MOTORS</span>
+    </a>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#collection">COLLECTION</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+    <a href="#collection" class="nav-btn">
+        EXPLORE CARS ↗
+    </a>
+
+</header>
+
+
+<!-- =====================================
+     HERO SECTION - 3D CAR
+===================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-glow"></div>
+
+    <!-- THREE.JS CANVAS -->
+    <canvas id="carCanvas"></canvas>
+
+    <!-- HERO CONTENT -->
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            WELCOME TO THE NEXT LEVEL
+        </p>
+
+        <h1>
+            ENGINEERED<br>
+            <span>BEYOND</span><br>
+            LIMITS.
+        </h1>
+
+        <p class="hero-text">
+            Where extraordinary engineering meets timeless luxury.
+            Discover a new dimension of automotive excellence.
+        </p>
+
+        <a href="#collection" class="gold-btn">
+            DISCOVER COLLECTION ↗
+        </a>
+
+    </div>
+
+
+    <!-- HERO FOOTER -->
+
+    <div class="hero-footer">
+
+        <span>EST. 2026</span>
+
+        <span>THE ART OF PERFORMANCE</span>
+
+        <span>SCROLL TO EXPLORE ↓</span>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     ABOUT SECTION
+===================================== -->
+
+<section class="about section" id="about">
+
+    <div class="about-text">
+
+        <p class="eyebrow">
+            01 — OUR PHILOSOPHY
+        </p>
+
+        <h2>
+            Not Just A Drive.<br>
+            <span>A Statement.</span>
+        </h2>
+
+        <p>
+            At AURELION MOTORS, we believe true luxury is never ordinary.
+            It is precision shaped into design, power transformed into
+            emotion, and engineering elevated into an experience.
+        </p>
+
+        <p>
+            Every creation represents our pursuit of perfection.
+            Every detail has a purpose. Every journey tells a story.
+        </p>
+
+        <a href="#experience" class="text-link">
+            EXPLORE OUR WORLD ↗
+        </a>
+
+    </div>
+
+
+    <div class="about-image">
+
+        <img
+            src="imgs/car2.png"
+            alt="AURELION luxury automobile"
+        >
+
+        <div class="image-caption">
+            DESIGNED WITHOUT COMPROMISE
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     COLLECTION SECTION
+===================================== -->
+
+<section class="collection section" id="collection">
+
+    <p class="eyebrow">
+        02 — DISCOVER YOUR MACHINE
+    </p>
+
+    <h2 class="section-heading">
+        Power Has A Name.
+    </h2>
+
+    <p class="section-intro">
+        Three expressions of performance.
+        One uncompromising philosophy.
+    </p>
+
+
+    <div class="car-grid">
+
+
+        <!-- CAR 01 -->
+
+        <article class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="imgs/car1.png"
+                    alt="Black luxury sports car"
+                >
+
+                <span class="car-number">
+                    01 / 03
+                </span>
+
+            </div>
+
+            <div class="car-info">
+
+                <p>THE ULTIMATE SUPERCAR</p>
+
+                <h3>OBSIDIAN GT</h3>
+
+                <span>V12 PERFORMANCE</span>
+
+                <a href="#contact">
+                    DISCOVER ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- CAR 02 -->
+
+        <article class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="imgs/car2.png"
+                    alt="Black luxury sedan"
+                >
+
+                <span class="car-number">
+                    02 / 03
+                </span>
+
+            </div>
+
+            <div class="car-info">
+
+                <p>PURE DRIVING EMOTION</p>
+
+                <h3>PHANTOM S</h3>
+
+                <span>GRAND TOURING</span>
+
+                <a href="#contact">
+                    DISCOVER ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- CAR 03 -->
+
+        <article class="car-card">
+
+            <div class="car-image">
+
+                <img
+                    src="imgs/car3.png"
+                    alt="Black luxury performance car"
+                >
+
+                <span class="car-number">
+                    03 / 03
+                </span>
+
+            </div>
+
+            <div class="car-info">
+
+                <p>COMMANDING PRESENCE</p>
+
+                <h3>VELOCITY X</h3>
+
+                <span>FUTURE PERFORMANCE</span>
+
+                <a href="#contact">
+                    DISCOVER ↗
+                </a>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     EXPERIENCE SECTION
+===================================== -->
+
+<section class="experience section" id="experience">
+
+    <p class="eyebrow">
+        03 — THE AURELION STANDARD
+    </p>
+
+    <h2 class="section-heading">
+        Beyond The Drive.
+    </h2>
+
+
+    <div class="experience-grid">
+
+
+        <div class="experience-card">
+
+            <span>01</span>
+
+            <h3>DESIGN</h3>
+
+            <p>
+                Sculpted with precision.
+                Every curve tells a story of elegance.
+            </p>
+
+        </div>
+
+
+        <div class="experience-card">
+
+            <span>02</span>
+
+            <h3>PERFORMANCE</h3>
+
+            <p>
+                Extraordinary engineering created
+                for pure driving excitement.
+            </p>
+
+        </div>
+
+
+        <div class="experience-card">
+
+            <span>03</span>
+
+            <h3>LUXURY</h3>
+
+            <p>
+                An exceptional experience crafted
+                around every detail.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     SHOWCASE SECTION
+===================================== -->
+
+<section class="showcase">
+
+    <div>
+
+        <p class="eyebrow">
+            REDEFINE YOUR JOURNEY
+        </p>
+
+        <h2>
+            Not Just A Car.<br>
+            <span>A Statement.</span>
+        </h2>
+
+        <p>
+            Precision. Power. Prestige.
+            Experience the extraordinary.
+        </p>
+
+        <a href="#contact" class="gold-btn">
+            DISCOVER MORE ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CONTACT SECTION
+===================================== -->
+
+<section class="contact section" id="contact">
+
+    <p class="eyebrow">
+        04 — CONNECT WITH US
+    </p>
+
+    <h2 class="section-heading">
+        Your Next Chapter.<br>
+        Begins Here.
+    </h2>
+
+    <p class="section-intro">
+        Connect with our team and discover
+        the world of AURELION MOTORS.
+    </p>
+
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            placeholder="YOUR NAME"
+            required
+        >
+
+        <input
+            type="email"
+            placeholder="EMAIL ADDRESS"
+            required
+        >
+
+        <select required>
+
+            <option value="">
+                SELECT A MODEL
+            </option>
+
+            <option>OBSIDIAN GT</option>
+
+            <option>PHANTOM S</option>
+
+            <option>VELOCITY X</option>
+
+        </select>
+
+
+        <textarea
+            placeholder="TELL US ABOUT YOUR INTEREST..."
+            rows="4"
+        ></textarea>
+
+
+        <button type="submit" class="gold-btn">
+            SEND ENQUIRY ↗
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <a href="#home" class="logo">
+        AURELION <span>MOTORS</span>
+    </a>
+
+    <p>
+        © 2026 AURELION MOTORS.
+        ALL RIGHTS RESERVED.
+    </p>
+
+    <a href="#home">
+        BACK TO TOP ↑
+    </a>
+
+</footer>
+
+
+<!-- =====================================
+     MAIN JAVASCRIPT
+===================================== -->
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
